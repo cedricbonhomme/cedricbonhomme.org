@@ -1,7 +1,7 @@
 +++
 title = "Contact"
 description = "Contact me"
-date = "2026-05-09"
+date = "2026-12-14"
 author = "Cédric Bonhomme"
 +++
 
@@ -44,6 +44,7 @@ IRC pings may need a nudge to catch my attention.
 ## Elsewhere
 
 You can also follow me on [Mastodon](https://fosstodon.org/@cedric) or
-subscribe to the [blog's RSS feed](/blog/index.xml).
+subscribe to the [blog's RSS feed](/blog/index.xml). I also have a
+[Gemini capsule](gemini://gemspace.cedricbonhomme.org).
 
 I don't always reply to social-media DMs.

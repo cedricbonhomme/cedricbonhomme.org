@@ -1,7 +1,7 @@
 +++
 title = "Friends from memory"
 description = "Friends from memory"
-date = "2025-10-12"
+date = "2026-12-14"
 author = "Cédric Bonhomme"
 +++
 
@@ -67,6 +67,7 @@ chronologically.
 - Jean Linis-Dinco
 - Eireann Leverett
 - Quentin Jerome
+- Nicol Daňková
 - Léa Ulusan
 
 Best friends, old friends, distant friends, new friends. If you're listed, I
@@ -74,4 +75,4 @@ remember you off the top of my head.
 
 If you find this some day when Googling your name, [drop me an email](/contact).
 
-Last edited: 2025-10-12
+Last edited: 2026-12-14
